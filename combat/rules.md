@@ -2,7 +2,7 @@
 title: Правила по боевке
 description: 
 published: 1
-date: 2026-12-14T20:36:41.778Z
+date: 2026-12-14T20:42:35.414Z
 tags: боевка
 editor: markdown
 dateCreated: 2026-12-14T20:36:41.778Z
